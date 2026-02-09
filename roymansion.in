@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roy Mansion</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f4f6f8;
+      color: #333;
+    }
+    header {
+      background-color: #2c3e50;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #34495e;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .container {
+      padding: 30px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .card {
+      background: #fff;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    footer {
+      background-color: #2c3e50;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Roy Mansion</h1>
+    <p>Welcome to Our Home</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="container">
+
+    <div class="card" id="home">
+      <h2>Home</h2>
+      <p>Roy Mansion is a warm and welcoming family home located in Assam. Built with love and care, it reflects comfort, tradition, and togetherness.</p>
+    </div>
+
+    <div class="card" id="about">
+      <h2>About Roy Mansion</h2>
+      <p>Roy Mansion is a private residential house designed for peaceful living. It stands as a symbol of family values, safety, and harmony. This website is created to share basic information and memories of our home.</p>
+    </div>
+
+    <div class="card" id="gallery">
+      <h2>Gallery</h2>
+      <p>Photos will be added soon.</p>
+    </div>
+
+    <div class="card" id="contact">
+      <h2>Contact</h2>
+      <p><strong>Address:</strong> Roy Mansion, Assam</p>
+      <p><strong>Email:</strong> example@email.com</p>
+      <p><strong>Phone:</strong> +91-XXXXXXXXXX</p>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>© 2026 Roy Mansion. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
